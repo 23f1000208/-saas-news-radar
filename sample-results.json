@@ -1,0 +1,99 @@
+{
+  "counts": {
+    "input": 9,
+    "filtered": 4,
+    "duplicates": 2,
+    "stories": 3
+  },
+  "stories": [
+    {
+      "title": "FableDesk raises $20M for SaaS CRM",
+      "url": "https://example.org/round",
+      "source": "",
+      "published_at": "2026-12-27",
+      "score": 95,
+      "points": {
+        "topic": 35,
+        "headline": 15,
+        "breadth": 5,
+        "event": 20,
+        "freshness": 20
+      },
+      "topics": [
+        "crm",
+        "saas"
+      ],
+      "duplicates": [
+        {
+          "title": "FableDesk secures $20 million for SaaS CRM expansion",
+          "url": "https://example.net/round",
+          "source": "",
+          "reason": "similar headline"
+        },
+        {
+          "title": "SaaS funding at FableDesk",
+          "url": "http://www.example.org/round/?utm_source=test",
+          "source": "",
+          "reason": "same URL"
+        }
+      ],
+      "summary": "FableDesk raised $20 million for its CRM platform. The company will use the funding to expand its CRM team."
+    },
+    {
+      "title": "LumenBay launches cloud database",
+      "url": "",
+      "source": "",
+      "published_at": "2026-12-26",
+      "score": 88,
+      "points": {
+        "topic": 35,
+        "headline": 15,
+        "breadth": 0,
+        "event": 20,
+        "freshness": 18
+      },
+      "topics": [
+        "cloud"
+      ],
+      "duplicates": [],
+      "summary": "LumenBay launched a managed database. Enterprise teams can automate daily backups."
+    },
+    {
+      "title": "B2B software outlook",
+      "url": "",
+      "source": "",
+      "published_at": "2026-12-13",
+      "score": 55,
+      "points": {
+        "topic": 35,
+        "headline": 15,
+        "breadth": 0,
+        "event": 0,
+        "freshness": 5
+      },
+      "topics": [
+        "b2b"
+      ],
+      "duplicates": [],
+      "summary": "Buyers are reviewing software budgets."
+    }
+  ],
+  "filtered": [
+    {
+      "record": 6,
+      "reason": "no SaaS topic"
+    },
+    {
+      "record": 7,
+      "reason": "promotion or recruitment"
+    },
+    {
+      "record": 8,
+      "reason": "no SaaS topic"
+    },
+    {
+      "record": 9,
+      "reason": "missing usable title"
+    }
+  ]
+}
