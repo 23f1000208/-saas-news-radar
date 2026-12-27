@@ -13,3 +13,7 @@ English topic rules consider the title and first 1500 body characters. Scores aw
 Normalized URLs match regardless of date. Headline comparisons use normalized word overlap, matching numeric tokens and a seven-day window when both dates exist. Similar headlines can conflate separate events and paraphrases can escape matching. Comparisons are quadratic in story count.
 
 Local TextRank selects up to two original sentences from the first 100, using headline similarity and redundancy filtering. Missing text yields null unless a duplicate supplies text. No external model or network is used.
+
+## Project prompts
+
+[Read all eight prompts](SaaS-News-Radar-Prompts.md) covering research, planning, implementation and testing.
